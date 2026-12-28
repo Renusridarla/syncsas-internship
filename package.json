@@ -1,0 +1,10 @@
+{
+  "name": "syncsas-internship",
+  "version": "1.0.0",
+  "description": "Syncsas Internship environment setup project",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "license": "ISC"
+}
